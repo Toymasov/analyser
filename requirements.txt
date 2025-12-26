@@ -1,0 +1,7 @@
+streamlit
+pandas
+requests # (Avvalgi KoboToolbox uchun)
+plotly
+openpyxl
+psycopg2-binary # PostgreSQL ulanishi uchun
+pytz
